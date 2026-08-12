@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Particulate Contamination in Paracetamol API",
+    "type": "text",
+    "content": "Customer: ABC Pharmaceuticals Ltd.\nContact: quality.assurance@abcpharma.com\nProduct: Paracetamol Active Pharmaceutical Ingredient (API)\nProduct Type: API\nBatch Number: PCM-2026-081\nManufacturing Date: 2025-11-15\nComplaint Received Date: 2026-08-10\nQuantity Received: 5000 kg\nAffected Quantity: 500 kg\nComplaint Description: Visible black particulate matter observed during incoming quality control sampling of drum #14 and drum #15. Material quarantined immediately at receiving bay."
+  },
+  {
+    "id": "sample-2",
+    "title": "Packaging Damage in Amoxicillin Capsules",
+    "type": "text",
+    "content": "Customer: Zenith Healthcare Ltd.\nContact: complaint.dept@zenithhealth.com\nProduct: Amoxicillin Trihydrate Capsules 500mg\nProduct Type: Finished Dosage Form (FDF)\nBatch Number: AMX-2026-042\nManufacturing Date: 2026-01-20\nComplaint Received Date: 2026-08-11\nQuantity Received: 10000 boxes\nAffected Quantity: 450 boxes\nComplaint Description: Outer shipper cartons arrived with severe crushing and broken tamper-evident seals on pallet #3 upon truck discharge."
+  },
+  {
+    "id": "sample-3",
+    "title": "Conversational Intake (Unstructured)",
+    "type": "text",
+    "content": "Hi QA Team, Apex LifeSciences reported that their shipment of Ibuprofen API (batch IBU-2026-99) had yellow discoloration in 2 out of 10 bags. Total quantity delivered was 2000 kg, and affected volume is around 400 kg. Please log this immediately."
+  }
+]
